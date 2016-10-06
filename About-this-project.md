@@ -5,7 +5,7 @@ Hello! We are **Team Robots** of Geckothon 2016.
 
 We're enabling conversational commerce.
  
-We believe that the most natural, instinctual form of transaction between two people has always been through a conversation. 
+We believe that the most natural, instinctual, form of a transaction between two people has always been through a conversation. 
 
 The natural ebb and flow of bartering in the marketplace has existed for 1000s of years. The advent of catalogs and more recently "the website" is the obvious anomaly in human history.
 
