@@ -16,3 +16,6 @@ The future of of commerce is going back to what we all naturally do, every day, 
 
 Here's a link to our presentation:
 http://bit.ly/2e4OnHD
+
+You can chat with our Bot here:
+https://www.facebook.com/PabloSCoBarDist/
